@@ -1,5 +1,7 @@
 # Social Media Sentiment Analysis
 
+**[Project report (PDF)](report/Project_Report.pdf)** · [read it on GitHub](report/Project_Report.md)
+
 Classifying tweets as positive or negative, using 1.6 million labelled tweets from 2009, TF-IDF and logistic regression.
 
 **Result: 77.4% accuracy** on 480,000 tweets the model had not seen.
